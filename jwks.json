@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "clinicflow-key-1",
+      "n": "h-SG6KwsQK4EbsHK6Uie3RvQsrxY6s0rIuE_1vM6RtNpOYnkJBpgQqTq5bk77Oasm8UTqsZJAb30qUzNNFqXTL9sAEGhPPkN4LrsNwaO-v1o-TiGi24ndgrbTQIoq2sfdVb5mOJVlShTtHLyA5nde1ltiJJbY7oDoOYao6fNEttWeUwKPoRRHkR0O2ZXW46BLujO8SLkwpCkhNxfWj4YER9blu2K-Fx-lkCRGYGgoKUoPk57Nv8VmLqKCvL8QSie9CN8xuhu14EqI3syWMHxH7oqGDeT6B_eUPrzdd62uPlspWdIqZDh-EoJU1LAhuBcwz0dgSJq2uBwzsll0qCTpQ",
+      "e": "AQAB"
+    }
+  ]
+}
